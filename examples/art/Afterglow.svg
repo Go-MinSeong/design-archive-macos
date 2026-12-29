@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#ef7051"/><stop offset="1" stop-color="#ffd391"/>
+  </linearGradient>
+</defs>
+<rect width="960" height="540" fill="url(#sky)"/>
+<circle cx="638" cy="218" r="130" fill="#fff0ad"/>
+<path d="M0 231L137 181L215 245L367 209L506 278L760 270L960 228V540H0Z" fill="#e76a52"/>
+<path d="M0 164L156 204L232 291L317 268L565 324L960 270V540H0Z" fill="#b5454f"/>
+<path d="M0 303H960V540H0Z" fill="#ff9971"/>
+<path d="M575 308h130l-12 7h-115ZM543 327h189l-27 7H529ZM583 351h127l-15 8H567ZM563 379h148l-28 8H548ZM607 413h67l-15 6h-64Z" fill="#ffdc98"/>
+<path d="M0 258L77 234L215 287L267 351L389 380L502 406L703 478L960 496V540H0Z" fill="#542345"/>
+<path d="M960 314L843 354L799 396L614 452L420 493L342 540H960Z" fill="#301d3e"/>
+<path d="M0 424L126 370L233 419L305 487L510 540H0Z" fill="#241b38"/>
+<path transform="translate(363 100) scale(1.1)" d="M-28 0Q-8 0 0 10Q9-4 26-4Q9 3 0 17Q-11 4-28 0" fill="#542345"/>
+<path transform="translate(439 146) scale(0.7)" d="M-28 0Q-8 0 0 10Q9-4 26-4Q9 3 0 17Q-11 4-28 0" fill="#542345"/>
+<path transform="translate(309 133) scale(0.6)" d="M-28 0Q-8 0 0 10Q9-4 26-4Q9 3 0 17Q-11 4-28 0" fill="#542345"/>
+</svg>

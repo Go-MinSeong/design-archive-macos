@@ -1,0 +1,29 @@
+{
+  "name": "design-archive-macos",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "bash build.sh",
+    "check": "tsc --noEmit",
+    "web": "esbuild web/main.tsx --bundle --minify --target=safari17 --outfile=.build/web/main.js",
+    "test": "npm run check && node --test tests/*.test.mjs && bash tests/native.sh"
+  },
+  "dependencies": {
+    "dompurify": "3.4.13",
+    "lucide-react": "0.544.0",
+    "marked": "18.1.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  }
+}

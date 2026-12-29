@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<defs>
+  <linearGradient id="tile" x2="0.2" y2="1">
+    <stop stop-color="#FF8A93"/><stop offset="1" stop-color="#C42463"/>
+  </linearGradient>
+</defs>
+<rect x="25" y="28" width="206" height="206" rx="49" fill="#181D32" opacity=".11"/>
+<rect x="25" y="25" width="206" height="206" rx="49" fill="url(#tile)"/>
+<rect x="26" y="26" width="204" height="204" rx="48" fill="none" stroke="#FFF" stroke-width="2" opacity=".22"/>
+<ellipse transform="rotate(0 128 128)" cx="128" cy="96" rx="23" ry="37" fill="#FFF0D8" opacity=".96"/>
+<ellipse transform="rotate(45 128 128)" cx="128" cy="96" rx="23" ry="37" fill="#FFC4BC" opacity=".96"/>
+<ellipse transform="rotate(90 128 128)" cx="128" cy="96" rx="23" ry="37" fill="#FFF0D8" opacity=".96"/>
+<ellipse transform="rotate(135 128 128)" cx="128" cy="96" rx="23" ry="37" fill="#FFC4BC" opacity=".96"/>
+<ellipse transform="rotate(180 128 128)" cx="128" cy="96" rx="23" ry="37" fill="#FFF0D8" opacity=".96"/>
+<ellipse transform="rotate(225 128 128)" cx="128" cy="96" rx="23" ry="37" fill="#FFC4BC" opacity=".96"/>
+<ellipse transform="rotate(270 128 128)" cx="128" cy="96" rx="23" ry="37" fill="#FFF0D8" opacity=".96"/>
+<ellipse transform="rotate(315 128 128)" cx="128" cy="96" rx="23" ry="37" fill="#FFC4BC" opacity=".96"/>
+<circle cx="128" cy="128" r="24" fill="#F88728"/><circle cx="128" cy="128" r="18" fill="#FFDF77"/>
+</svg>

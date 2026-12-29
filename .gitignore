@@ -1,0 +1,14 @@
+.env
+.env.*
+.DS_Store
+dev/
+node_modules/
+.build/
+*.app/
+*.dmg
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+*.key
+*.pem
