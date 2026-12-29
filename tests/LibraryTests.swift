@@ -1,7 +1,24 @@
-import Foundation
+import AppKit
 
 @main
 struct LibraryTests {
+    // Sample tiles share the same inset. Linked artwork keeps its original shape.
+    static func checkIcon(_ preview: String, path: String) {
+        let icon = NSBitmapImageRep(data: Data(base64Encoded: preview)!)!
+        let side = icon.pixelsWide
+        precondition(side == icon.pixelsHigh, path)
+        func solid(_ x: Int, _ y: Int) -> Bool {
+            icon.colorAt(x: x * side / 100, y: y * side / 100)!.alphaComponent > 0.5
+        }
+        for edge in [8, 92] {
+            precondition(!solid(edge, 50) && !solid(50, edge), path)
+        }
+        for edge in [12, 88] {
+            precondition(solid(edge, 50) && solid(50, edge), path)
+            precondition(!solid(edge, 12) && !solid(edge, 88), path)
+        }
+    }
+
     static func main() throws {
         let fm = FileManager.default
         let here = URL(fileURLWithPath: fm.currentDirectoryPath, isDirectory: true)
@@ -23,8 +40,10 @@ struct LibraryTests {
         let expected = Set(manifest.split(separator: "\n").map { "Examples/" + $0 })
         precondition(Set(bundled.map { $0["path"] as! String }) == expected)
         for example in bundled where ["svg", "png", "mp4"].contains((example["path"] as! NSString).pathExtension) {
-            let preview = try lib.preview(path: example["path"] as! String, full: false)
+            let path = example["path"] as! String
+            let preview = try lib.preview(path: path, full: false)
             precondition(!preview.isEmpty)
+            if path.hasPrefix("Examples/icons/") { checkIcon(preview, path: path) }
         }
 
         let missing = try scan(folder, warnings: true)

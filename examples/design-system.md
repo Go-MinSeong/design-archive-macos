@@ -1,10 +1,16 @@
 # Field notes
 
-This library follows a day on the coast, from the first light on the water to the last ferry home.
+Coast follows a day by the sea. Studio collects icons, colors and motion from working apps. See [usage notes](USAGE.md) before sharing the examples.
 
 ## Color
 
 Start with the [Coast palettes](themes/Coast.md). Use one accent for the current selection. Pair each state with a word or shape so it stays clear in grayscale.
+
+Compare [Sunset and Sage](themes/Studio.md). Follow the `accent` and `accent-hover` rows to see how the same control changes on dark and light surfaces.
+
+## Icons
+
+Compare the single check on [Check](icons/Check.svg) with the circular badge on [Stamp](icons/Stamp.png). At 32 px, look at the space around each check mark. Switch to 64 px to inspect the details.
 
 ## Spacing
 
@@ -17,7 +23,7 @@ Start with the [Coast palettes](themes/Coast.md). Use one accent for the current
 
 ## Motion
 
-Keep a still frame next to each loop. In [Phase](motion/phase/Phase.mp4), the orbit closes in four seconds. Look at the [poster](motion/phase/poster.png) to check how it reads at rest.
+Compare [Phase](motion/phase/Phase.mp4), a four-second loop at 60 fps, with [Apogee](motion/apogee/Apogee.mp4), a ten-second loop at 24 fps. In the [Apogee poster](motion/apogee/poster.png), notice the space on the left where text can sit without covering the globe.
 
 ## Components
 

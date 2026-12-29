@@ -23,19 +23,37 @@ test('the example manifest lists only regular files and covers the library', () 
       entry(path, /\.(md|html|json|css)$/.test(path) ? readFileSync('examples/' + path, 'utf8') : undefined),
     ),
   )
-  assert.equal(iconSets(items).length, 8)
+  const icons = iconSets(items)
+  assert.equal(icons.length, 20)
+  assert.ok(icons.every((group) => group.length === 1))
   assert.equal(items.filter((i) => i.section === 'art').length, 4)
   assert.equal(items.find((i) => i.section === 'skill').title, 'palette-review')
+  const colors = palettes(items)
+  assert.deepEqual(colors.map((p) => p.name), ['Lagoon', 'Dusk', 'Apricot', 'Sunset', 'Sage'])
   assert.deepEqual(
-    palettes(items).map((p) => p.name),
-    ['Lagoon', 'Dusk', 'Apricot'],
+    colors.slice(3).map((p) => [Object.keys(p.tokens).length, p.tokens.accent]),
+    [[10, '#FF7A59'], [10, '#2F7D4F']],
   )
-  const clip = items.find((i) => i.type === 'movie')
-  assert.equal(clip.scene.fps, 60)
-  assert.equal(clip.poster.relative, 'motion/phase/poster.png')
+  assert.deepEqual(
+    items.filter((i) => i.type === 'movie').map((i) => [i.title, i.scene, i.poster?.relative]),
+    [
+      ['Apogee', { width: 1280, height: 800, duration: 10, fps: 24 }, 'motion/apogee/poster.png'],
+      ['Phase', { width: 960, height: 540, duration: 4, fps: 60 }, 'motion/phase/poster.png'],
+    ],
+  )
   const [fileset] = codeSets(items)
   assert.equal(fileset[0].relative, 'design-code/steps/preview.png')
   assert.equal(fileset.filter((i) => i.type === 'code' && i.search.includes('aria-current')).length, 2)
+})
+
+test('every bundled example has a matching usage note', () => {
+  const paths = readFileSync('examples.txt', 'utf8').trim().split('\n')
+  const notes = JSON.parse(readFileSync('examples/usage.json', 'utf8'))
+  assert.deepEqual(Object.keys(notes).sort(), paths.filter((p) => p !== 'usage.json'))
+  for (const path of paths) {
+    if (/^(icons\/|motion\/apogee\/|themes\/Studio\.md$)/.test(path))
+      assert.equal(notes[path], 'Viewer demo · See USAGE.md', path)
+  }
 })
 
 test('exact usage notes never transfer to other files or independently linked sources', () => {

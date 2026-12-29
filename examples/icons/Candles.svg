@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+  <linearGradient id="tile" x1="0" y1="1" x2="1" y2="0">
+    <stop stop-color="#1E222F"/>
+    <stop offset="1" stop-color="#3C366B"/>
+  </linearGradient>
+</defs>
+<rect x="100" y="112" width="824" height="824" rx="196" fill="#181D32" opacity=".11"/>
+<rect x="100" y="100" width="824" height="824" rx="196" fill="url(#tile)"/>
+<rect x="104" y="104" width="816" height="816" rx="192" fill="none" stroke="#c6caff" stroke-width="8" opacity=".16"/>
+<g transform="translate(512 512) scale(.9) translate(-527 -440)">
+  <path d="M260 390V720 M450 290V660 M640 160V530" fill="none" stroke="#9FC9FF" stroke-width="26" stroke-linecap="round"/>
+  <g fill="#DCEAFF">
+    <rect x="215" y="595" width="90" height="110" rx="18"/>
+    <rect x="405" y="425" width="90" height="110" rx="18"/>
+    <rect x="595" y="305" width="90" height="110" rx="18"/>
+  </g>
+  <path d="M180 680L430 520L650 420L845 250" fill="none" stroke="#68B5FF" stroke-width="28" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="845" cy="250" r="34" fill="#9FD1FF"/>
+</g>
+</svg>
